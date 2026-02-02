@@ -1,0 +1,20 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 1200;
+  border: 5px;
+  margin: auto;
+}
+
+table {
+  border: 5px solid red;
+  width: 100%;
+}
+
+table tr td {
+  padding-top: 5px;
+  font-size: medium;
+}
